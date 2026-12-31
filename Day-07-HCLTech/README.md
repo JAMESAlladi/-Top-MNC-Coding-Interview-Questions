@@ -990,7 +990,7 @@ Artificial Intelligence | Machine Learning |
 Data Structures and Algorithms
 
 - GitHub: [JAMESAlladi](https://github.com/JAMESAlladi)
-- LinkedIn: [Bhavanesh Nidamanuri](https://www.linkedin.com/in/bhavaneshnidamanuri)
+- LinkedIn: [ALLADI JAMES PAUL](https://www.linkedin.com/in/jamespaulalladi/)
 
 ---
 
